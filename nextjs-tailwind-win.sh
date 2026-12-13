@@ -444,7 +444,7 @@ export default eslintConfig
 EOF
 
 
-GIT Setup
+# GIT Setup
 
 git init
 
