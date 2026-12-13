@@ -444,16 +444,16 @@ export default eslintConfig
 EOF
 
 
-# GIT Setup
+GIT Setup
 
-# git init
+git init
 
-# git remote add origin "${Repo_Name}"
-# git branch -M main
+git remote add origin "${Repo_Name}"
+git branch -M main
 
-# git add .
-# git commit -m 'initial commit'
-# git push -u origin main
+git add .
+git commit -m 'initial commit'
+git push -u origin main
 
 echo "copy and paste cd ~/workspace/${Project_Name}-client"
 
